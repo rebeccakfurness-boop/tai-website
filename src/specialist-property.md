@@ -1,6 +1,7 @@
 ---
 title: Specialist Property
 description: If you identify a property market segment with niche requirements, talk to TAI. We respond to non-standard risks in a tailored and innovative way.
+permalink: /services/specialist-property/
 banner: specialist-property
 heading: Specialist Property
 button: { text: View our policy forms, url: /forms-downloads/ }

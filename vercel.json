@@ -3,18 +3,69 @@
   "framework": null,
   "buildCommand": "npm run build",
   "outputDirectory": "_site",
+  "redirects": [
+    {
+      "source": "/services",
+      "destination": "/#our-solutions",
+      "permanent": true
+    },
+    {
+      "source": "/services/",
+      "destination": "/#our-solutions",
+      "permanent": true
+    },
+    {
+      "source": "/policies",
+      "destination": "/forms-downloads/",
+      "permanent": true
+    },
+    {
+      "source": "/policies/",
+      "destination": "/forms-downloads/",
+      "permanent": true
+    },
+    {
+      "source": "/:document(accountants-supplementary-questionnaire|corporate-travel-policy-0324|corporate-travel-proposal-form|liability-policy-wording-0722|pa-and-illness-policy-0922|pa-claim-form|pa-group-proposal-form|pa-individual-proposal-form|professional-indemnity-proposal-form|professional-indemnity-renewal-declaration|professional-indemnity-wording-0722|recruitment-pi-wording-0722|tai-pa-health-declaration|technology-liability-policy-0722|travel-claim-form-2)",
+      "destination": "/forms-downloads/",
+      "permanent": false
+    },
+    {
+      "source": "/:document(accountants-supplementary-questionnaire|corporate-travel-policy-0324|corporate-travel-proposal-form|liability-policy-wording-0722|pa-and-illness-policy-0922|pa-claim-form|pa-group-proposal-form|pa-individual-proposal-form|professional-indemnity-proposal-form|professional-indemnity-renewal-declaration|professional-indemnity-wording-0722|recruitment-pi-wording-0722|tai-pa-health-declaration|technology-liability-policy-0722|travel-claim-form-2)/",
+      "destination": "/forms-downloads/",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/:path(.*\\.pdf)",
+      "destination": "/forms-downloads/",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "Content-Security-Policy", "value": "default-src 'self'; img-src 'self' data:; frame-src https://www.google.com; form-action 'self'; base-uri 'none'; frame-ancestors 'none'" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; img-src 'self' data:; frame-src https://www.google.com; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
       ]
     },
     {
       "source": "/images/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     }
   ]
 }

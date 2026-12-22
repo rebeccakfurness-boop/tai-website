@@ -1,14 +1,14 @@
 {
-  "url": "https://www.tai.co.nz",
+  "url": "https://tai.co.nz",
   "email": "jonathong@tai.co.nz",
   "address": "Level 1, 3 Morton Street, Freemans Bay, Auckland 1010",
   "postal": "PO Box 99 481, Newmarket, New Zealand",
   "map": "https://www.google.com/maps?q=3+Morton+Street,+Freemans+Bay,+Auckland+1010&z=14&output=embed",
   "solutions": [
-    { "title": "Liability", "url": "/liability/" },
-    { "title": "Personal Accident and Illness", "url": "/personal-accident-and-illness/" },
-    { "title": "Travel Insurance", "url": "/travel-insurance/" },
-    { "title": "Specialist Property", "url": "/specialist-property/" }
+    { "title": "Liability", "url": "/services/liability/" },
+    { "title": "Personal Accident and Illness", "url": "/services/personal-accident/" },
+    { "title": "Travel Insurance", "url": "/services/travel-insurance/" },
+    { "title": "Specialist Property", "url": "/services/specialist-property/" }
   ],
   "nav": [
     { "title": "Claims", "url": "/claims/" },

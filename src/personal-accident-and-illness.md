@@ -1,6 +1,7 @@
 ---
 title: Personal Accident and Illness
 description: TAI is one of the few providers in New Zealand offering individual and group Personal Accident and Illness insurance solutions.
+permalink: /services/personal-accident/
 banner: personal-accident-and-illness
 heading: TAI is one of the few providers in New Zealand offering individual and group Personal Accident and Illness insurance solutions
 button: { text: View our policy forms, url: /forms-downloads/ }

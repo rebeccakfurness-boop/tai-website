@@ -1,6 +1,7 @@
 ---
 title: Liability
 description: TAI is a leading provider of specialised liability insurance solutions in New Zealand, distributed through insurance brokers.
+permalink: /services/liability/
 banner: liability
 heading: TAI is a leading provider of specialised liability insurance solutions
 button: { text: View our policy forms, url: /forms-downloads/ }

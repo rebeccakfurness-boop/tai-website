@@ -1,6 +1,7 @@
 ---
 title: Travel Insurance
 description: Travel Insurance comes in many different forms. TAI can provide solutions for any type of travel risk, through New Zealand insurance brokers.
+permalink: /services/travel-insurance/
 banner: travel-insurance
 heading: Travel Insurance comes in many different forms. TAI can provide solutions for any type of travel risk.
 button: { text: View our policy forms, url: /forms-downloads/ }

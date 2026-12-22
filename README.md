@@ -36,3 +36,7 @@ Placeholders disappear by themselves once the file exists. `npm run missing` lis
 - `CONTACT_TO`: optional, defaults to `jonathong@tai.co.nz`
 
 `npm start` does not run the function. Use `vercel dev` to try the form locally.
+
+## Page addresses
+
+Pages keep the addresses used by the previous WordPress site (solution pages are under `/services/`). Old document links redirect to Forms & Downloads: see `redirects` in `vercel.json`.

@@ -1,9 +1,9 @@
 {
   "url": "https://tai.co.nz",
-  "email": "jonathong@tai.co.nz",
-  "address": "Level 1, 3 Morton Street, Freemans Bay, Auckland 1010",
+  "email": "admin@tai.co.nz",
+  "address": "3/527a Rosebank Road, Avondale, Auckland 1026",
   "postal": "PO Box 99 481, Newmarket, New Zealand",
-  "map": "https://www.google.com/maps?q=3+Morton+Street,+Freemans+Bay,+Auckland+1010&z=14&output=embed",
+  "map": "https://www.google.com/maps?q=3/527a+Rosebank+Road,+Avondale,+Auckland+1026&z=14&output=embed",
   "solutions": [
     { "title": "Liability", "url": "/services/liability/" },
     { "title": "Personal Accident and Illness", "url": "/services/personal-accident/" },

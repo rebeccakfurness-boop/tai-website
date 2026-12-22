@@ -25,18 +25,113 @@
       "permanent": true
     },
     {
-      "source": "/:document(accountants-supplementary-questionnaire|corporate-travel-policy-0324|corporate-travel-proposal-form|liability-policy-wording-0722|pa-and-illness-policy-0922|pa-claim-form|pa-group-proposal-form|pa-individual-proposal-form|professional-indemnity-proposal-form|professional-indemnity-renewal-declaration|professional-indemnity-wording-0722|recruitment-pi-wording-0722|tai-pa-health-declaration|technology-liability-policy-0722|travel-claim-form-2)",
-      "destination": "/forms-downloads/",
+      "source": "/:document(accountants-supplementary-questionnaire|liability-policy-wording-0722|professional-indemnity-proposal-form|professional-indemnity-renewal-declaration|professional-indemnity-wording-0722|recruitment-pi-wording-0722|technology-liability-policy-0722|corporate-travel-policy-0324|corporate-travel-proposal-form|pa-and-illness-policy-0922|pa-claim-form|pa-group-proposal-form|pa-individual-proposal-form|tai-pa-health-declaration|travel-claim-form)",
+      "destination": "/files/:document.pdf",
       "permanent": false
     },
     {
-      "source": "/:document(accountants-supplementary-questionnaire|corporate-travel-policy-0324|corporate-travel-proposal-form|liability-policy-wording-0722|pa-and-illness-policy-0922|pa-claim-form|pa-group-proposal-form|pa-individual-proposal-form|professional-indemnity-proposal-form|professional-indemnity-renewal-declaration|professional-indemnity-wording-0722|recruitment-pi-wording-0722|tai-pa-health-declaration|technology-liability-policy-0722|travel-claim-form-2)/",
-      "destination": "/forms-downloads/",
+      "source": "/:document(accountants-supplementary-questionnaire|liability-policy-wording-0722|professional-indemnity-proposal-form|professional-indemnity-renewal-declaration|professional-indemnity-wording-0722|recruitment-pi-wording-0722|technology-liability-policy-0722|corporate-travel-policy-0324|corporate-travel-proposal-form|pa-and-illness-policy-0922|pa-claim-form|pa-group-proposal-form|pa-individual-proposal-form|tai-pa-health-declaration|travel-claim-form)/",
+      "destination": "/files/:document.pdf",
       "permanent": false
     },
     {
-      "source": "/wp-content/uploads/:path(.*\\.pdf)",
-      "destination": "/forms-downloads/",
+      "source": "/travel-claim-form-2",
+      "destination": "/files/travel-claim-form.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/travel-claim-form-2/",
+      "destination": "/files/travel-claim-form.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/uploads\\/2024\\/06\\/Accountants-Supplementary-Questionnaire.pdf",
+      "destination": "/files/accountants-supplementary-questionnaire.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/uploads\\/2024\\/06\\/Corporate-Travel-Policy-0324.pdf",
+      "destination": "/files/corporate-travel-policy-0324.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/uploads\\/2024\\/06\\/Corporate-Travel-Proposal-Form.pdf",
+      "destination": "/files/corporate-travel-proposal-form.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/uploads\\/2024\\/06\\/Liability-Policy-wording-0722.pdf",
+      "destination": "/files/liability-policy-wording-0722.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/uploads\\/2024\\/06\\/PA-Claim-Form.pdf",
+      "destination": "/files/pa-claim-form.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/uploads\\/2024\\/06\\/PA-Group-Proposal-Form.pdf",
+      "destination": "/files/pa-group-proposal-form.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/uploads\\/2024\\/06\\/PA-Individual-Proposal-Form.pdf",
+      "destination": "/files/pa-individual-proposal-form.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/uploads\\/2024\\/06\\/PA-and-Illness-Policy-0922.pdf",
+      "destination": "/files/pa-and-illness-policy-0922.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/uploads\\/2024\\/06\\/Professional-Indemnity-Proposal-Form.pdf",
+      "destination": "/files/professional-indemnity-proposal-form.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/uploads\\/2024\\/06\\/Professional-Indemnity-Renewal-Declaration.pdf",
+      "destination": "/files/professional-indemnity-renewal-declaration.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/uploads\\/2024\\/06\\/Professional-Indemnity-Wording-0722.pdf",
+      "destination": "/files/professional-indemnity-wording-0722.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/uploads\\/2024\\/06\\/Recruitment-PI-Wording-0722.pdf",
+      "destination": "/files/recruitment-pi-wording-0722.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/uploads\\/2024\\/06\\/TAI-PA-Health-Declaration.pdf",
+      "destination": "/files/tai-pa-health-declaration.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/uploads\\/2024\\/06\\/Technology-Liability-Policy-0722.pdf",
+      "destination": "/files/technology-liability-policy-0722.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/uploads\\/2024\\/06\\/Travel-Claim-Form.pdf",
+      "destination": "/files/travel-claim-form.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/uploads\\/2024\\/09\\/16414_TAI-Liability-Policy-wording_Tech.pdf",
+      "destination": "/files/technology-liability-policy-0722.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/uploads\\/2024\\/09\\/16414_TAI-Professional-Indemnity-Wording.pdf",
+      "destination": "/files/professional-indemnity-wording-0722.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/wp-content/uploads/uploads\\/2024\\/09\\/17542_TAI-Liability-Policy-wording.pdf",
+      "destination": "/files/liability-policy-wording-0722.pdf",
       "permanent": false
     }
   ],

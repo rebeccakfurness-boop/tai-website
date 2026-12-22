@@ -1,0 +1,13 @@
+{
+  "logo": { "type": "logo", "placeholder": "TAI logo", "alt": "TAI, a division of Insurance Wholesale Limited" },
+  "fair-insurance-code": { "type": "logo", "placeholder": "Fair Insurance Code member logo", "alt": "Fair Insurance Code member" },
+  "hero": { "placeholder": "Photo: man in deck chair on beach", "alt": "Man relaxing in a deck chair on a beach, looking out to sea" },
+  "liability": { "placeholder": "Photo: signing contract, scales of justice", "alt": "Person signing a contract beside a set of scales" },
+  "personal-accident-and-illness": { "placeholder": "Photo: carer and man in wheelchair", "alt": "Carer pushing a man in a wheelchair" },
+  "corporate-travel": { "placeholder": "Photo: boardroom", "alt": "Boardroom with a long table and chairs" },
+  "travel-insurance": { "placeholder": "Photo: traveller at airport", "alt": "Traveller with a suitcase in an airport terminal" },
+  "specialist-property": { "placeholder": "Photo: hands over wooden houses", "alt": "Hands sheltering small wooden model houses" },
+  "claims": { "placeholder": "Photo: claim form and laptop", "alt": "Claim form being handed across a desk" },
+  "forms-downloads": { "placeholder": "Photo: pen filling in a form", "alt": "Hand filling in a form with a pen" },
+  "contact-us": { "placeholder": "Photo: contact banner", "alt": "Desk with a cup" }
+}

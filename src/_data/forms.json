@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Liability",
+    "items": [
+      { "title": "Accountants Supplementary Questionnaire", "file": "accountants-supplementary-questionnaire.pdf" },
+      { "title": "Liability Policy wording 0722", "file": "liability-policy-wording-0722.pdf" },
+      { "title": "Professional Indemnity Proposal Form", "file": "professional-indemnity-proposal-form.pdf" },
+      { "title": "Professional Indemnity Renewal Declaration", "file": "professional-indemnity-renewal-declaration.pdf" },
+      { "title": "Professional Indemnity Wording 0722", "file": "professional-indemnity-wording-0722.pdf" },
+      { "title": "Recruitment PI Wording 0722", "file": "recruitment-pi-wording-0722.pdf" },
+      { "title": "Technology Liability Policy 0722", "file": "technology-liability-policy-0722.pdf" }
+    ]
+  },
+  {
+    "title": "Accident & Health",
+    "items": [
+      { "title": "Corporate Travel Policy 0324", "file": "corporate-travel-policy-0324.pdf" },
+      { "title": "Corporate Travel Proposal Form", "file": "corporate-travel-proposal-form.pdf" },
+      { "title": "PA and Illness Policy 0922", "file": "pa-and-illness-policy-0922.pdf" },
+      { "title": "PA Claim Form", "file": "pa-claim-form.pdf" },
+      { "title": "PA Group Proposal Form", "file": "pa-group-proposal-form.pdf" },
+      { "title": "PA Individual Proposal Form", "file": "pa-individual-proposal-form.pdf" },
+      { "title": "TAI PA Health Declaration", "file": "tai-pa-health-declaration.pdf" },
+      { "title": "Travel Claim Form", "file": "travel-claim-form.pdf" }
+    ]
+  }
+]

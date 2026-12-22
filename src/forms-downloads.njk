@@ -1,0 +1,27 @@
+---
+title: Forms & Downloads
+description: Download TAI policy wordings, proposal forms and claim forms for liability, corporate travel, and personal accident and illness insurance.
+banner: forms-downloads
+heading: All of the forms that you will need can be found here. Contact us if you need assistance.
+fullWidth: true
+---
+<div class="wrap section prose"><h2>{{ heading }}</h2></div>
+{%- for group in forms %}
+<section class="form-group"><div class="wrap section">
+  <h2>{{ group.title }}</h2>
+  <ul class="forms">
+    {%- for form in group.items %}
+    <li>
+      <svg class="doc-icon" aria-hidden="true" viewBox="0 0 48 64"><path fill-rule="evenodd" d="M4 0h26v18h18v42a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V4a4 4 0 0 1 4-4zm8 30v4h24v-4zm0 9v4h24v-4zm0 9v4h24v-4z"/><path d="M34 0l14 14H34z"/></svg>
+      <h3>{{ form.title }}</h3>
+      {% if form.file | fileExists -%}
+      <a class="button" href="/files/{{ form.file }}" download>Download<span class="sr"> {{ form.title }} (PDF)</span>
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M6.5 1h3v6H13L8 12 3 7h3.5zM1 11h2v2h10v-2h2v4H1z"/></svg></a>
+      {%- else -%}
+      <span class="button button-off">Download<span class="sr"> {{ form.title }}: not available yet</span></span>
+      {%- endif %}
+    </li>
+    {%- endfor %}
+  </ul>
+</div></section>
+{%- endfor %}

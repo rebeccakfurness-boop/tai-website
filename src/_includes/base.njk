@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ metaTitle or (title + " | TAI") }}</title>
+{% if description %}<meta name="description" content="{{ description }}">{% endif %}
+{% if noindex %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:title" content="{{ metaTitle or (title + " | TAI") }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">{% endif %}
+<link rel="icon" href="data:,">
+<link rel="preload" href="/assets/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="wrap header-row">
+    <a class="logo" href="/">{% photo "logo", { eager: true, sizes: "160px" } %}</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav">
+      <span class="menu-icon" aria-hidden="true"></span>Menu
+    </button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <ul>
+        <li class="has-sub">
+          <button type="button" class="sub-button" aria-expanded="false" aria-controls="solutions-menu">Our Solutions
+            <svg aria-hidden="true" width="10" height="7" viewBox="0 0 10 7"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </button>
+          <ul id="solutions-menu" class="sub">
+            {%- for item in site.solutions %}
+            <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+            {%- endfor %}
+          </ul>
+        </li>
+        {%- for item in site.nav %}
+        <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+{{ content | safe }}
+</main>
+<footer class="footer">
+  <div class="wrap footer-cols">
+    <div>
+      <h2>TAI</h2>
+      <p>A division of Insurance Wholesale Limited.</p>
+    </div>
+    <nav aria-label="Useful links">
+      <h2>Useful links</h2>
+      <ul>
+        <li><a href="/#our-solutions">Our Solutions</a>
+          <ul>
+            {%- for item in site.solutions %}
+            <li><a href="{{ item.url }}">{{ item.title }}</a></li>
+            {%- endfor %}
+          </ul>
+        </li>
+        {%- for item in site.nav %}
+        <li><a href="{{ item.url }}">{{ item.title }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    <div>
+      <h2>Connect with us</h2>
+      {% include "contact-details.njk" %}
+    </div>
+  </div>
+  <div class="footer-bar"><div class="wrap">© <span id="year">{{ buildYear }}</span> Insurance Wholesale Limited.</div></div>
+</footer>
+</body>
+</html>

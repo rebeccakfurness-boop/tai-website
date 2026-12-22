@@ -1,0 +1,115 @@
+---
+layout: base.njk
+title: Home
+metaTitle: TAI | Liability, Travel and Personal Accident Insurance
+description: TAI is a New Zealand based Underwriting Agency providing specialist insurance solutions through broker partners, backed by Lloyd’s of London.
+hero:
+  title: Leading Liability, Travel and Personal Accident Insurances
+  text: TAI is a New Zealand based Underwriting Agency established to provide high quality and diverse insurance solutions to selected specialist markets through our broker partners using products backed by Lloyd’s of London.
+  button: Tell me more
+sectors:
+  title: We focus on a small number of specialist sectors
+  cards:
+    - { title: Liability, photo: liability, url: /liability/ }
+    - { title: Personal Accident and Illness, photo: personal-accident-and-illness, url: /personal-accident-and-illness/ }
+    - { title: Corporate Travel, photo: corporate-travel, url: /travel-insurance/ }
+    - { title: Leisure Travel, photo: travel-insurance, url: /travel-insurance/ }
+    - { title: Specialist Property, photo: specialist-property, url: /specialist-property/ }
+  text:
+    - Our solutions are specifically designed to meet the requirements of niche markets to ensure that our broker partners and their clients have the most effective and relevant cover for their specific needs.
+    - Contact us to understand how we can help you and your customer.
+  button: Contact us
+solutions:
+  - title: Liability
+    photo: liability
+    url: /liability/
+    text: "TAI liability solutions can cover most liability risks either through our binders or through our international partners. Our solutions cover the following areas:"
+    points:
+      - Professional Indemnity
+      - Public and Products Liability
+      - Management Liability
+      - Warranty and Indemnity
+  - title: Personal Accident and Illness
+    photo: personal-accident-and-illness
+    url: /personal-accident-and-illness/
+    text: "TAI offers solutions in the following areas:"
+    points:
+      - Individual Lump Sum Accident & Weekly Accident and Illness
+      - Group Lump Sum Accident & Weekly Accident and Illness
+      - Tailored solutions for businesses wanting to protect their employees, for a range of reasons including high risk occupations, employee benefits, or as part of an attraction and retention policy
+  - title: Travel Insurance
+    photo: travel-insurance
+    url: /travel-insurance/
+    text: "TAI is a specialist provider of travel insurance solutions providing:"
+    points:
+      - Annual Corporate Travel
+      - Group Travel
+      - Leisure Travel
+      - Specialist solutions for professional sports (teams and individuals)
+      - Targeted specialist occupations, for example pilots, marine, remote locations
+      - Inbound workers and students
+  - title: Specialist Property
+    photo: specialist-property
+    url: /specialist-property/
+    text: Talk to us if you have a niche market that is not effectively serviced by local providers.
+about:
+  title: About Us
+  text: TAI, a division of Insurance Wholesale Limited, has been in operation for over 30 years, providing specialist insurance products from Lloyd’s of London to New Zealand customers.
+  button: Learn more
+---
+<section class="hero">
+  {% photo "hero", { eager: true } %}
+  <div class="wrap">
+    <div class="hero-box">
+      <h1>{{ hero.title }}</h1>
+      <p>{{ hero.text }}</p>
+      <a class="button" href="/about-us/">{{ hero.button }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section centred">
+  <h2>{{ sectors.title }}</h2>
+  <ul class="cards">
+    {%- for card in sectors.cards %}
+    <li><a class="card" href="{{ card.url }}">
+      <div class="card-photo">{% photo card.photo, { decorative: true, sizes: "(min-width: 981px) 220px, (min-width: 600px) 33vw, 100vw" } %}</div>
+      <h3>{{ card.title }}</h3>
+    </a></li>
+    {%- endfor %}
+  </ul>
+  <div class="narrow">
+    {%- for paragraph in sectors.text %}
+    <p>{{ paragraph }}</p>
+    {%- endfor %}
+    <p><a class="button" href="/contact-us/">{{ sectors.button }}</a></p>
+  </div>
+</section>
+
+<section class="wrap section solutions" id="our-solutions">
+  <h2 class="centred">Our Solutions</h2>
+  {%- for item in solutions %}
+  <div class="solution">
+    <div class="solution-photo">{% photo item.photo, { sizes: "(min-width: 768px) 480px, 100vw" } %}</div>
+    <div>
+      <h3>{{ item.title }}</h3>
+      <p>{{ item.text }}</p>
+      {% if item.points %}<ul>
+        {%- for point in item.points %}
+        <li>{{ point }}</li>
+        {%- endfor %}
+      </ul>{% endif %}
+      <a class="button" href="{{ item.url }}">Learn more<span class="sr"> about {{ item.title }}</span></a>
+    </div>
+  </div>
+  {%- endfor %}
+</section>
+
+<section class="about-band">
+  {% photo "claims", { decorative: true } %}
+  <div class="wrap centred">
+    <h2>{{ about.title }}</h2>
+    <p>{{ about.text }}</p>
+    <a class="button" href="/about-us/">{{ about.button }}<span class="sr"> about TAI</span></a>
+  </div>
+</section>

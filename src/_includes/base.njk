@@ -64,6 +64,9 @@
         {%- for item in site.nav %}
         <li><a href="{{ item.url }}">{{ item.title }}</a></li>
         {%- endfor %}
+        {%- for item in site.footerLinks %}
+        <li><a href="{{ item.url }}">{{ item.title }}</a></li>
+        {%- endfor %}
       </ul>
     </nav>
     <div>

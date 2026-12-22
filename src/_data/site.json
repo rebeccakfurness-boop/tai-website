@@ -15,5 +15,8 @@
     { "title": "Forms & Downloads", "url": "/forms-downloads/" },
     { "title": "About Us", "url": "/about-us/" },
     { "title": "Contact Us", "url": "/contact-us/" }
+  ],
+  "footerLinks": [
+    { "title": "Complaints and Dispute Resolution", "url": "/complaints/" }
   ]
 }

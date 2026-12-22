@@ -141,7 +141,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; img-src 'self' data:; frame-src https://www.google.com; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"
+          "value": "default-src 'self'; img-src 'self' data:; frame-src https://www.google.com; form-action 'none'; base-uri 'none'; frame-ancestors 'none'"
         },
         {
           "key": "X-Content-Type-Options",

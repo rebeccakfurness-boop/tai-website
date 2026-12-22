@@ -41,7 +41,6 @@ main:focus { outline: none; }
 .button:hover { background: var(--button-hover); }
 .button svg { fill: currentColor; margin-left: .35rem; }
 .button-off, .button-off:hover { background: #e4e4e4; color: #595959; cursor: not-allowed; }
-.button[disabled] { background: #6b6b6b; cursor: wait; }
 
 /* ---------- Header ---------- */
 .header { position: relative; z-index: 10; background: #fff; border-bottom: 1px solid #ddd; }
@@ -118,6 +117,7 @@ main:focus { outline: none; }
 
 /* ---------- Inner pages ---------- */
 .prose h2 { margin-bottom: 1em; }
+.prose p + h2 { margin-top: 1.5em; font-size: 1.6rem; }
 .prose ul { padding-left: 1.25rem; }
 .prose > :last-child { margin-bottom: 0; }
 .button-row { margin-top: 1.75rem; }
@@ -131,22 +131,12 @@ main:focus { outline: none; }
 .about { display: grid; grid-template-columns: 3fr 2fr; gap: 3rem; align-items: start; }
 .member-logo { width: min(260px, 100%); aspect-ratio: 1; margin-inline: auto; }
 .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
-.map { width: 100%; height: 320px; margin-top: 1.5rem; border: 0; background: #e8e8e8; }
+.map { width: 100%; height: 380px; border: 0; background: #e8e8e8; }
 @media (max-width: 767px) { .about, .contact { grid-template-columns: 1fr; } }
 
 .contact-details { list-style: none; margin: 0; padding: 0; }
 .contact-details li { position: relative; padding-left: 1.5rem; margin-bottom: .3rem; }
 .contact-details svg { position: absolute; left: 0; top: .4em; width: 15px; height: 15px; fill: var(--coral); }
-
-/* ---------- Contact form ---------- */
-.field { margin-bottom: 1rem; }
-.field label { display: block; }
-.field :is(input, textarea) { width: 100%; padding: .7rem .8rem; border: 1px solid #858585; border-radius: 0; background: #eee; color: var(--heading); font: inherit; }
-.field [aria-invalid="true"] { border: 2px solid #b3261e; }
-.error, .form-status.failed { margin: .25rem 0 0; color: #b3261e; }
-.error:empty { display: none; }
-.form-status { margin-top: 1rem; }
-.trap { position: absolute; left: -9999px; }
 
 /* ---------- Footer ---------- */
 .footer { background: var(--footer); color: #fff; font-size: 1rem; }
